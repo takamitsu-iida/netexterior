@@ -61,19 +61,20 @@ GitHub上の `netexterior` リポジトリを使い、`https://<ユーザー名>
 
 ### 通常の更新
 
-初回設定が済んでいれば、プロジェクトのルートの `main` ブランチで次の2段階に分けて実行します。GNU Make・Bashと、上記の開発環境（Node.js・依存関係）が必要です。nvmを使う場合は、そのシェルで先に `nvm use` を実行してください。
+初回設定が済んでいれば、プロジェクトのルートの `main` ブランチで次の2段階に分けて実行します。GNU Make・Bash・nvmと、上記の開発環境（Node.js・依存関係）が必要です。
 
 ```bash
-make deploy  # ビルド・公開用コミットまで（pushしない）
+make deploy  # ローカル用・公開用ビルドと公開用コミットまで（pushしない）
 make push    # 公開するタイミングで実行
 ```
 
-[Makefile](Makefile) の `make deploy` がビルド → 公開用worktreeの追跡済みファイルの入れ替え → コミットまで実行します。古いハッシュ名のアセットも削除し、差分がなければコミットを省略します。**pushは行いません。** `make push` は準備済みのコミットを `origin gh-pages` にpushするだけで、再ビルド・コミット・強制pushはしません。
+[Makefile](Makefile) の `make deploy` はまず通常のローカル用 `dist/` とGitHub Pages用 `dist-pages/` をそれぞれビルドします。その後、`dist-pages/` だけを公開用worktreeにコピーしてコミットします。古いハッシュ名のアセットも削除し、差分がなければコミットを省略します。**pushは行いません。** `make push` は準備済みのコミットを `origin gh-pages` にpushするだけで、再ビルド・コミット・強制pushはしません。
 
+- `make deploy`、`make build-pages`、`make preview-pages` は自動的に `nvm use` で `.nvmrc` のバージョンを選びます。nvmは `NVM_DIR` または既定の `~/.nvm` から読み込みます。nvmまたは指定バージョンが未導入の場合は停止するので、先にnvmを用意し、`nvm install` を実行してください。切り替えはMake内部だけで、呼び出し元のシェルには反映されません。`make push`、`make check-pages`、`make` のヘルプにはnvmは不要です。
 - 既定の公開用worktreeは `../netexterior-pages`。別の場所なら `make deploy PAGES_WORKTREE=/path/to/netexterior-pages` と指定します。`make push` にも同じ `PAGES_WORKTREE` を指定してください。
 - `make deploy` と `make push` は、公開先が同じリポジトリの `gh-pages` worktreeであることと、未コミット・未追跡・無視対象のファイルがないことを確認し、条件を満たさなければ停止します。自動的な削除・stash・ブランチ切り替えはしません。
 - **ソース側は現在の作業内容（未コミットの変更も含む）をビルドします。** ソースのコミット・pushは行いません。公開したい内容か確認してから実行してください。
-- ビルド失敗時は公開先を変更しません。コピーやコミットの途中で失敗した場合は、公開用worktreeの `git status` を確認して変更を整理してから再実行してください。pushが拒否された場合は、認証やリモートとの差分を解決してから `make push` のみ再実行してください。
+- いずれかのビルドが失敗した場合は公開用worktreeを変更しません。公開用ビルドが失敗した場合でも、先に完了した `dist/` は更新済みです。コピーやコミットの途中で失敗した場合は、公開用worktreeの `git status` を確認して変更を整理してから再実行してください。pushが拒否された場合は、認証やリモートとの差分を解決してから `make push` のみ再実行してください。
 
 公開前に画面を確認したい場合は、次のコマンドを使えます。
 
@@ -94,7 +95,7 @@ npm run preview:pages
 
 公開処理だけのテストは `node --test src/pagesDeploy.test.ts` で実行できます（`npm test` にも含まれます）。Git・GNU Make・Bashを使い、一時リポジトリとローカルのbareリポジトリで更新・停止条件・再試行を検証するため、GitHubにはpushしません。
 
-公開用の出力先は `dist-pages/` です。プレビューでは表示されたURLの `/netexterior/` と `/netexterior/ports/` を確認してください。通常の `npm run dev`、`npm run build`、`npm run preview` と出力先 `dist/` は変更されません。リポジトリ名や公開パスを変更する場合は、`package.json` の両コマンドの `--base` を変更してください。
+公開用の出力先は `dist-pages/` です。プレビューでは表示されたURLの `/netexterior/` と `/netexterior/ports/` を確認してください。`make build-pages` は `dist-pages/` のみを更新し、`make deploy` は通常の `npm run build` と同じ `dist/` も更新します。通常の `npm run dev`、`npm run build`、`npm run preview` 自体は変更されません。リポジトリ名や公開パスを変更する場合は、`package.json` の両コマンドの `--base` を変更してください。
 
 ### 初回設定
 

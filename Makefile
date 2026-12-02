@@ -5,22 +5,33 @@ SHELL := /bin/bash
 PAGES_WORKTREE ?= ../netexterior-pages
 export PAGES_WORKTREE
 
+define npm-with-nvm
+export NVM_DIR="$${NVM_DIR:-$$HOME/.nvm}"; \
+if [[ ! -s "$$NVM_DIR/nvm.sh" ]]; then \
+	echo "Error: nvm not found at $$NVM_DIR/nvm.sh; install nvm or set NVM_DIR." >&2; \
+	exit 1; \
+fi; \
+source "$$NVM_DIR/nvm.sh" --no-use; \
+nvm use; \
+npm run $(1)
+endef
+
 .PHONY: help build-pages preview-pages check-pages deploy push
 
 help:
 	@printf '%s\n' \
 		'make               Show this help' \
-		'make deploy        Build and commit GitHub Pages locally (no push)' \
+		'make deploy        Build local and Pages, then commit (no push)' \
 		'make push          Push the prepared gh-pages commits (no build)' \
-		'make build-pages   Build GitHub Pages without publishing' \
-		'make preview-pages Preview the existing GitHub Pages build' \
+		'make build-pages   Build GitHub Pages using .nvmrc' \
+		'make preview-pages Preview the existing build using .nvmrc' \
 		'make check-pages   Check the publishing worktree without changing it'
 
 build-pages:
-	npm run build:pages
+	@$(call npm-with-nvm,build:pages)
 
 preview-pages:
-	npm run preview:pages
+	@$(call npm-with-nvm,preview:pages)
 
 check-pages:
 	@if [[ "$$(git symbolic-ref --short HEAD)" != main ]]; then \
@@ -46,6 +57,7 @@ check-pages:
 	fi
 
 deploy: check-pages
+	@$(call npm-with-nvm,build)
 	$(MAKE) build-pages
 	@for file in index.html ports/index.html .nojekyll; do \
 		if [[ ! -f "dist-pages/$$file" ]]; then \

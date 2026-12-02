@@ -12,12 +12,16 @@ function fixture(t: TestContext) {
   const source = join(root, 'source');
   const pages = join(root, 'pages worktree');
   const remote = join(root, 'remote.git');
-  const bin = join(root, 'bin');
+  const nodeBin = join(root, 'node-bin');
+  const nvm = join(root, 'nvm directory');
   mkdirSync(source);
-  mkdirSync(bin);
+  mkdirSync(nodeBin);
+  mkdirSync(nvm);
   const env = {
     ...process.env,
-    PATH: `${bin}:${dirname(process.execPath)}:${process.env.PATH}`,
+    PATH: `${dirname(process.execPath)}:${process.env.PATH}`,
+    NVM_DIR: nvm,
+    TEST_NODE_BIN: nodeBin,
     GIT_CONFIG_GLOBAL: '/dev/null',
     GIT_CONFIG_NOSYSTEM: '1',
     GIT_AUTHOR_NAME: 'Pages test',
@@ -42,23 +46,64 @@ function fixture(t: TestContext) {
   git(pages, 'commit', '-m', 'Initial pages');
   git(pages, 'push', 'origin', 'gh-pages');
   copyFileSync(new URL('../Makefile', import.meta.url), join(source, 'Makefile'));
-  writeFileSync(join(bin, 'npm'), `#!/bin/sh
+  writeFileSync(join(source, '.nvmrc'), '22\n');
+  writeFileSync(join(nvm, 'nvm.sh'), `nvm() {
+  test "$#" -eq 1 && test "$1" = use || return 1
+  if test -f nvm-fails; then echo "nvm use failed" >&2; return 1; fi
+  export NVM_SELECTED="$(cat .nvmrc)"
+  export PATH="$TEST_NODE_BIN:$PATH"
+}
+`);
+  writeFileSync(join(nodeBin, 'npm'), `#!/bin/sh
 set -eu
-test "$1 $2" = "run build:pages"
-if test -f build-fails; then echo "Build failed" >&2; exit 1; fi
-mkdir -p dist-pages/ports dist-pages/assets
-printf 'rack page' > dist-pages/index.html
-printf 'ports page' > dist-pages/ports/index.html
-printf 'new asset' > dist-pages/assets/new.js
-if ! test -f incomplete-build; then touch dist-pages/.nojekyll; fi
+test "\${NVM_SELECTED-}" = "$(cat .nvmrc)"
+if test "$1 $2" = "run preview:pages"; then echo "Preview uses Node $NVM_SELECTED"; exit 0; fi
+case "$1 $2" in
+  "run build") output=dist ;;
+  "run build:pages") output=dist-pages ;;
+  *) echo "Unexpected npm command: $*" >&2; exit 1 ;;
+esac
+if test -f build-fails || test -f "$output-fails"; then echo "Build failed: $output" >&2; exit 1; fi
+mkdir -p "$output/ports" "$output/assets"
+printf '%s rack page' "$output" > "$output/index.html"
+printf '%s ports page' "$output" > "$output/ports/index.html"
+printf 'new asset' > "$output/assets/new.js"
+if ! test -f incomplete-build; then touch "$output/.nojekyll"; fi
 `, { mode: 0o755 });
   function make(...args: string[]) {
     return spawnSync('make', [...args, `PAGES_WORKTREE=${pages}`], { cwd: source, env, encoding: 'utf8' });
   }
-  return { source, pages, remote, git, make };
+  return { source, pages, remote, nvm, git, make };
 }
 
-test('make shows help; deploy prepares locally and only push publishes the build', (t) => {
+test('Node targets activate .nvmrc and stop on missing or failing nvm', (t) => {
+  const f = fixture(t);
+  const before = f.git(f.pages, 'rev-parse', 'HEAD');
+  const build = f.make('build-pages');
+  assert.equal(build.status, 0, build.stderr);
+  assert.equal(readFileSync(join(f.source, 'dist-pages/index.html'), 'utf8'), 'dist-pages rack page');
+  assert.equal(existsSync(join(f.source, 'dist')), false);
+  const preview = f.make('preview-pages');
+  assert.equal(preview.status, 0, preview.stderr);
+  assert.match(preview.stdout, /Preview uses Node 22/);
+
+  writeFileSync(join(f.source, 'nvm-fails'), '');
+  for (const command of ['build-pages', 'preview-pages', 'deploy']) {
+    const result = f.make(command);
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /nvm use failed/);
+  }
+  assert.equal(f.git(f.pages, 'rev-parse', 'HEAD'), before);
+  rmSync(join(f.nvm, 'nvm.sh'));
+  const missing = f.make('build-pages');
+  assert.notEqual(missing.status, 0);
+  assert.match(missing.stderr, /nvm not found/);
+  assert.equal(f.make().status, 0);
+  assert.equal(f.make('check-pages').status, 0);
+  assert.equal(f.make('push').status, 0);
+});
+
+test('deploy builds local and Pages outputs, and only push publishes the Pages build', (t) => {
   const f = fixture(t);
   const before = f.git(f.pages, 'rev-parse', 'HEAD');
   const help = f.make();
@@ -71,13 +116,18 @@ test('make shows help; deploy prepares locally and only push publishes the build
   const dryRun = f.make('-n', 'deploy');
   assert.equal(dryRun.status, 0, dryRun.stderr);
   assert.equal(f.git(f.pages, 'rev-parse', 'HEAD'), before);
+  assert.equal(existsSync(join(f.source, 'dist')), false);
   assert.equal(existsSync(join(f.source, 'dist-pages')), false);
 
   const deploy = f.make('deploy');
   assert.equal(deploy.status, 0, deploy.stderr);
+  assert.equal(readFileSync(join(f.source, 'dist/index.html'), 'utf8'), 'dist rack page');
+  assert.equal(readFileSync(join(f.source, 'dist/ports/index.html'), 'utf8'), 'dist ports page');
+  assert.equal(readFileSync(join(f.source, 'dist-pages/index.html'), 'utf8'), 'dist-pages rack page');
+  assert.equal(readFileSync(join(f.source, 'dist-pages/ports/index.html'), 'utf8'), 'dist-pages ports page');
   assert.equal(f.git(f.pages, 'ls-files'), '.nojekyll\nassets/new.js\nindex.html\nports/index.html');
   assert.equal(existsSync(join(f.pages, 'old.js')), false);
-  assert.equal(readFileSync(join(f.pages, 'ports/index.html'), 'utf8'), 'ports page');
+  assert.equal(readFileSync(join(f.pages, 'ports/index.html'), 'utf8'), 'dist-pages ports page');
   assert.equal(f.git(f.pages, 'status', '--porcelain'), '');
   const prepared = f.git(f.pages, 'rev-parse', 'HEAD');
   assert.notEqual(prepared, before);
@@ -123,14 +173,15 @@ test('deploy and push refuse dirty, untracked, ignored, or wrong-branch publishi
   assert.equal(f.git(f.pages, 'rev-parse', 'HEAD'), before);
 });
 
-test('build failure preserves pages and push can be retried without rebuilding or committing', (t) => {
+test('either build failure preserves pages and push can be retried without rebuilding', (t) => {
   const f = fixture(t);
   const before = f.git(f.pages, 'rev-parse', 'HEAD');
-  for (const marker of ['build-fails', 'incomplete-build']) {
+  for (const marker of ['build-fails', 'dist-pages-fails', 'incomplete-build']) {
     writeFileSync(join(f.source, marker), '');
     const result = f.make('deploy');
     assert.notEqual(result.status, 0);
-    assert.match(result.stderr, marker === 'build-fails' ? /Build failed/ : /incomplete build/);
+    assert.match(result.stderr, marker === 'incomplete-build' ? /incomplete build/ : /Build failed/);
+    assert.equal(existsSync(join(f.source, 'dist/index.html')), marker !== 'build-fails');
     assert.equal(f.git(f.pages, 'rev-parse', 'HEAD'), before);
     assert.equal(f.git(f.pages, 'status', '--porcelain'), '');
     rmSync(join(f.source, marker));
