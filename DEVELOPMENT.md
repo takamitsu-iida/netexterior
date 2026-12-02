@@ -42,6 +42,19 @@ npm run dev
 
 `npm run build` は `dist/index.html` と `dist/ports/index.html`、共通アセットを生成します。`npm run preview` でも同じURL構成で確認できます。配信時は `dist/` 全体を配置し、`/ports/` には `ports/index.html` を配信してください（すべてのURLをラック側のHTMLへ書き換えるSPAフォールバックは不要です）。サブパスに配信する場合は `npm run build -- --base=/netexterior/` のように指定すると、アプリ間リンクと画像URLにも反映されます。
 
+### 開発サーバーで依存キャッシュの更新に失敗した場合
+
+Viteで `EACCES: permission denied, rename .../.vite/deps_temp_... -> .../.vite/deps` が出ると、依存モジュールを配信できず、ブラウザに `504 (Outdated Optimize Dep)` が出ることがあります。まずこのプロジェクトの開発サーバーを `Ctrl+C` で停止し、プロジェクトのルートで生成キャッシュだけを削除して再起動します。
+
+```bash
+rm -rf node_modules/.vite
+npm run dev
+```
+
+起動後にブラウザを強制再読み込みしてください。この環境では、所有者・書き込み権限に問題がない状態でも発生し、キャッシュ再作成後は両画面の表示とサーバー再起動を確認できました。再発する場合は、同じプロジェクトのViteが重複起動していないか、キャッシュの所有者・権限やファイルロックを確認してください。`sudo` でViteを起動したり、権限を一律に広げたりする必要はありません。
+
+`GmailAcrobatFteCoachmark` や `content-script-*.js` の `showOneChild` はアプリ内の識別子ではなく、ブラウザ拡張機能由来と考えられます。504とは切り分け、拡張機能を無効にしたブラウザでも確認してください。
+
 ## GitHub Pagesでデモ公開
 
 GitHub上の `netexterior` リポジトリを使い、`https://<ユーザー名>.github.io/netexterior/` に公開する場合の手順です。カタログと画像を準備したローカル環境でビルドします。
@@ -53,7 +66,52 @@ npm run preview:pages
 
 公開用の出力先は `dist-pages/` です。プレビューでは表示されたURLの `/netexterior/` と `/netexterior/ports/` を確認してください。通常の `npm run dev`、`npm run build`、`npm run preview` と出力先 `dist/` は変更されません。リポジトリ名や公開パスを変更する場合は、`package.json` の両コマンドの `--base` を変更してください。
 
-GitHubの公開用ブランチ（例：`gh-pages`）のルートに、`dist-pages/` の**中身一式**を配置してコミット・プッシュします。隠しファイル `.nojekyll` も含めてください。GitHubの **Settings → Pages → Build and deployment** で **Deploy from a branch** を選び、そのブランチと `/(root)` を指定します。ソースコードやVSSXを公開用ブランチに置く必要はありません。更新時もローカルでビルドし、成果物を反映します。
+このリポジトリでは、ソースを `main`、ビルド済みファイルを `gh-pages` に分けます。初回は `main` でビルドと表示確認をしてから、別の作業フォルダ（Git worktree）に、ソースの履歴を引き継がない `gh-pages` ブランチを作成します。現在のフォルダは `main` のままです。以下はすべて現在のプロジェクトのルートで実行します。
+
+```bash
+# main で実行
+git switch main
+npm run build:pages
+npm run preview:pages
+```
+
+プレビューで `/netexterior/` と `/netexterior/ports/` を確認し、プレビューを `Ctrl+C` で終了してから続けます。カタログと画像の準備が済んでいない場合は、先にこのガイドの準備手順を完了してください。
+
+初回のみ、以下の手順で未使用の隣接フォルダに公開用worktreeを作成します。
+
+```bash
+git worktree add --detach ../netexterior-pages main
+git -C ../netexterior-pages switch --orphan gh-pages
+cp -a dist-pages/. ../netexterior-pages/
+git -C ../netexterior-pages add -A
+git -C ../netexterior-pages diff --cached --stat
+git -C ../netexterior-pages commit -m "Deploy GitHub Pages"
+```
+
+`git diff --cached --stat` の出力をコミット前に確認してください。`dist-pages/` の**中身一式**が公開用worktreeのルートにあり、`.nojekyll` も含まれていることを確認します。`dist-pages/` ディレクトリ自体は公開ブランチに追加しません。開発用フォルダで直接orphanブランチに切り替えると `.gitignore` がなくなり、`.env` や依存関係などを誤追加するおそれがあるため、公開専用のworktreeを使います。既に `gh-pages` や `../netexterior-pages` がある場合は初回コマンドを再実行せず、`git worktree list` で確認してください。
+
+公開準備ができたときだけ、次のコマンドでpushします。
+
+```bash
+git -C ../netexterior-pages push -u origin gh-pages
+```
+
+GitHubの **Settings → Pages → Build and deployment** で **Deploy from a branch**、ブランチ `gh-pages`、フォルダ `/(root)` を選びます。
+
+2回目以降は `main` でビルドしたあと、公開用worktreeの既存ファイルを入れ替えて更新します。`git status` でブランチが `gh-pages` であり、未コミットの変更がないことを確認してから `git rm` を実行してください。これは公開用worktreeの追跡済みファイルだけを削除し、古いハッシュ名のアセットが残ることを防ぎます。
+
+```bash
+git switch main
+npm run build:pages
+git -C ../netexterior-pages status --short --branch
+git -C ../netexterior-pages rm -r -- .
+cp -a dist-pages/. ../netexterior-pages/
+git -C ../netexterior-pages add -A
+git -C ../netexterior-pages diff --cached --stat
+git -C ../netexterior-pages commit -m "Update GitHub Pages"
+```
+
+内容を確認してから `git -C ../netexterior-pages push` すると公開が更新されます。差分がない場合はコミット不要です。ソースコードやVSSXを公開用ブランチに置く必要はありません。
 
 `.nojekyll` によりJekyllでの処理を省きます。GitHub側ではPagesの配信ワークフローが自動実行されますが、アプリのビルドはローカルで行います。`public/` 内のファイルは非掲載機種の画像も含めて出力にコピーされるため、公開前に `dist-pages/` の内容と[利用条件](README.md#visioステンシルの利用条件)を確認してください。GitHub Pagesは原則としてインターネットに公開されます。
 
