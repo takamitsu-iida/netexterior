@@ -37,7 +37,7 @@ function ModelPortGuide({ guide }: { guide: PortGuideDefinition }) {
   if (!firstPort) throw new Error(`${guide.id}: no ports defined`);
   const [memberCount, setMemberCount] = useState(1);
   const [memberNumber, setMemberNumber] = useState(1);
-  const [selectedNumber, setSelectedNumber] = useState<number | null>(firstPort.number);
+  const [selectedNumber, setSelectedNumber] = useState<number | null>(null);
   const [query, setQuery] = useState('');
   const [searchError, setSearchError] = useState<string | null>(null);
   const [searchNotice, setSearchNotice] = useState<string | null>(null);
@@ -57,9 +57,9 @@ function ModelPortGuide({ guide }: { guide: PortGuideDefinition }) {
   }
 
   useEffect(() => {
-    if (!imageLoaded || selectedNumber === null) return;
+    if (!imageLoaded || (selectedNumber === null && initialScrollDone.current)) return;
     const scroll = scrollRef.current;
-    const button = scroll?.querySelector<HTMLButtonElement>(`[data-member="${memberNumber}"][data-port="${selectedNumber}"]`);
+    const button = scroll?.querySelector<HTMLButtonElement>(`[data-member="${memberNumber}"][data-port="${selectedNumber ?? firstPort.number}"]`);
     if (!scroll || !button) return;
     const bounds = scroll.getBoundingClientRect();
     const target = button.getBoundingClientRect();
@@ -78,7 +78,7 @@ function ModelPortGuide({ guide }: { guide: PortGuideDefinition }) {
     if (top < scroll.scrollTop + 8 || bottom > scroll.scrollTop + scroll.clientHeight - 8) {
       scroll.scrollTo({ top: top - (scroll.clientHeight - button.offsetHeight) / 2 });
     }
-  }, [imageLoaded, memberCount, memberNumber, selectedNumber, searchRevision, zoom]);
+  }, [imageLoaded, memberCount, memberNumber, selectedNumber, searchRevision, zoom, firstPort.number]);
 
   function selectPort(member: number, number: number) {
     setMemberNumber(member);
