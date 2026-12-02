@@ -82,6 +82,8 @@ npm run dev
 
 ## 開発・公開
 
+GitHub Pagesの初回設定後は、`main` ブランチで `make deploy` を実行するとビルド・公開用コミットまで行えます。公開するタイミングで別途 `make push` を実行してください。`make` 単独ではヘルプを表示します。
+
 [GitHub Pagesへの公開](DEVELOPMENT.md#github-pagesでデモ公開)、機種・カタログの追加、画像生成、実装、テストは[開発・保守ガイド](DEVELOPMENT.md)を参照してください。
 
 ## Visioステンシルの利用条件

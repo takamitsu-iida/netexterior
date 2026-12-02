@@ -59,12 +59,44 @@ npm run dev
 
 GitHub上の `netexterior` リポジトリを使い、`https://<ユーザー名>.github.io/netexterior/` に公開する場合の手順です。カタログと画像を準備したローカル環境でビルドします。
 
+### 通常の更新
+
+初回設定が済んでいれば、プロジェクトのルートの `main` ブランチで次の2段階に分けて実行します。GNU Make・Bashと、上記の開発環境（Node.js・依存関係）が必要です。nvmを使う場合は、そのシェルで先に `nvm use` を実行してください。
+
+```bash
+make deploy  # ビルド・公開用コミットまで（pushしない）
+make push    # 公開するタイミングで実行
+```
+
+[Makefile](Makefile) の `make deploy` がビルド → 公開用worktreeの追跡済みファイルの入れ替え → コミットまで実行します。古いハッシュ名のアセットも削除し、差分がなければコミットを省略します。**pushは行いません。** `make push` は準備済みのコミットを `origin gh-pages` にpushするだけで、再ビルド・コミット・強制pushはしません。
+
+- 既定の公開用worktreeは `../netexterior-pages`。別の場所なら `make deploy PAGES_WORKTREE=/path/to/netexterior-pages` と指定します。`make push` にも同じ `PAGES_WORKTREE` を指定してください。
+- `make deploy` と `make push` は、公開先が同じリポジトリの `gh-pages` worktreeであることと、未コミット・未追跡・無視対象のファイルがないことを確認し、条件を満たさなければ停止します。自動的な削除・stash・ブランチ切り替えはしません。
+- **ソース側は現在の作業内容（未コミットの変更も含む）をビルドします。** ソースのコミット・pushは行いません。公開したい内容か確認してから実行してください。
+- ビルド失敗時は公開先を変更しません。コピーやコミットの途中で失敗した場合は、公開用worktreeの `git status` を確認して変更を整理してから再実行してください。pushが拒否された場合は、認証やリモートとの差分を解決してから `make push` のみ再実行してください。
+
+公開前に画面を確認したい場合は、次のコマンドを使えます。
+
+```bash
+make build-pages
+make preview-pages
+# 確認後、Ctrl+Cでプレビューを終了
+make deploy
+make push
+```
+
+`make check-pages` は公開先のチェックのみ、`make` はコマンド一覧を表示します。以下のnpmコマンドも引き続き利用できます。
+
 ```bash
 npm run build:pages
 npm run preview:pages
 ```
 
+公開処理だけのテストは `node --test src/pagesDeploy.test.ts` で実行できます（`npm test` にも含まれます）。Git・GNU Make・Bashを使い、一時リポジトリとローカルのbareリポジトリで更新・停止条件・再試行を検証するため、GitHubにはpushしません。
+
 公開用の出力先は `dist-pages/` です。プレビューでは表示されたURLの `/netexterior/` と `/netexterior/ports/` を確認してください。通常の `npm run dev`、`npm run build`、`npm run preview` と出力先 `dist/` は変更されません。リポジトリ名や公開パスを変更する場合は、`package.json` の両コマンドの `--base` を変更してください。
+
+### 初回設定
 
 このリポジトリでは、ソースを `main`、ビルド済みファイルを `gh-pages` に分けます。初回は `main` でビルドと表示確認をしてから、別の作業フォルダ（Git worktree）に、ソースの履歴を引き継がない `gh-pages` ブランチを作成します。現在のフォルダは `main` のままです。以下はすべて現在のプロジェクトのルートで実行します。
 
@@ -93,25 +125,12 @@ git -C ../netexterior-pages commit -m "Deploy GitHub Pages"
 公開準備ができたときだけ、次のコマンドでpushします。
 
 ```bash
-git -C ../netexterior-pages push -u origin gh-pages
+make push
 ```
 
 GitHubの **Settings → Pages → Build and deployment** で **Deploy from a branch**、ブランチ `gh-pages`、フォルダ `/(root)` を選びます。
 
-2回目以降は `main` でビルドしたあと、公開用worktreeの既存ファイルを入れ替えて更新します。`git status` でブランチが `gh-pages` であり、未コミットの変更がないことを確認してから `git rm` を実行してください。これは公開用worktreeの追跡済みファイルだけを削除し、古いハッシュ名のアセットが残ることを防ぎます。
-
-```bash
-git switch main
-npm run build:pages
-git -C ../netexterior-pages status --short --branch
-git -C ../netexterior-pages rm -r -- .
-cp -a dist-pages/. ../netexterior-pages/
-git -C ../netexterior-pages add -A
-git -C ../netexterior-pages diff --cached --stat
-git -C ../netexterior-pages commit -m "Update GitHub Pages"
-```
-
-内容を確認してから `git -C ../netexterior-pages push` すると公開が更新されます。差分がない場合はコミット不要です。ソースコードやVSSXを公開用ブランチに置く必要はありません。
+2回目以降は上記の `make deploy` で準備し、`make push` で公開できます。ソースコードやVSSXを公開用ブランチに置く必要はありません。
 
 `.nojekyll` によりJekyllでの処理を省きます。GitHub側ではPagesの配信ワークフローが自動実行されますが、アプリのビルドはローカルで行います。`public/` 内のファイルは非掲載機種の画像も含めて出力にコピーされるため、公開前に `dist-pages/` の内容と[利用条件](README.md#visioステンシルの利用条件)を確認してください。GitHub Pagesは原則としてインターネットに公開されます。
 
