@@ -1,0 +1,38 @@
+{
+  "name": "netexterior",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run catalog -- check && tsc --noEmit && vite build",
+    "build:pages": "npm run build -- --base=/netexterior/ --outDir=dist-pages",
+    "catalog": "node scripts/catalog.ts",
+    "ports": "node scripts/port-guides.ts",
+    "test": "node --test src/*.test.ts",
+    "preview": "vite preview",
+    "preview:pages": "vite preview --base=/netexterior/ --outDir=dist-pages"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "lucide-react": "^1.81.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  }
+}

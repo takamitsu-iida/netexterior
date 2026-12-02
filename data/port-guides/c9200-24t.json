@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "id": "c9200-24t",
+  "model": "C9200-24T",
+  "stencil": {
+    "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+    "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a",
+    "master": "C9200-24T Front"
+  },
+  "image": {
+    "file": "c9200-24t-front.png",
+    "width": 2285,
+    "height": 218,
+    "sha256": "6f9eaa852b7f540828d80c22757e7a3a82f301449811b66df40622d10efb325d"
+  },
+  "portCount": 24,
+  "naming": {
+    "type": "GigabitEthernet",
+    "alias": "Gi",
+    "slot": 0,
+    "memberMax": 8
+  },
+  "layout": {
+    "columnX": [979, 1044, 1110, 1175, 1240, 1306, 1402, 1468, 1533, 1598, 1664, 1729],
+    "rows": [
+      { "y": 56, "portNumbers": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23] },
+      { "y": 124, "portNumbers": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24] }
+    ],
+    "width": 59,
+    "height": 45
+  },
+  "evidence": {
+    "status": "diagram-only",
+    "note": "固定24ポートはVisio正面図の2群です。1X〜12X、13X〜24Xの表記と上下矢印から上段を奇数、下段を偶数として読み取りました。上下段を個別に走査し、12列のX座標・幅が一致することを確認しました。右端はC9200-NM-BLANKです。アップリンク・管理ポートは対象外で、実機との照合は未実施です。",
+    "sources": [
+      {
+        "label": "Cisco公式 ポート仕様・スタック台数（表2・5）",
+        "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/nb-06-cat9200-ser-data-sheet-cte-en.html"
+      },
+      {
+        "label": "Cisco公式 インタフェース命名規則",
+        "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/configuration_guide/int_hw/b_1715_int_and_hw_9200_cg/configuring_interface_characteristics.html#interface_configuration_mode"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "id": "c9200cx-12t-2x2g",
+  "model": "C9200CX-12T-2X2G",
+  "stencil": {
+    "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+    "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a",
+    "master": "C9200CX-12T-2X2G Front"
+  },
+  "image": {
+    "file": "c9200cx-12t-2x2g-front.png",
+    "width": 1275,
+    "height": 211,
+    "sha256": "a5610164bf189ad343c780cc95e2d21eef02b0b79ae526657e14104e1466e968"
+  },
+  "portCount": 12,
+  "naming": {
+    "type": "GigabitEthernet",
+    "alias": "Gi",
+    "slot": 0,
+    "memberMax": 1
+  },
+  "layout": {
+    "columnX": [233, 300, 366, 433, 499, 565],
+    "rows": [
+      { "y": 56, "portNumbers": [1, 3, 5, 7, 9, 11] },
+      { "y": 122, "portNumbers": [2, 4, 6, 8, 10, 12] }
+    ],
+    "width": 59,
+    "height": 45
+  },
+  "evidence": {
+    "status": "diagram-only",
+    "note": "対象はVisio正面図の1X〜12Xで示された12個のダウンリンクです。上下矢印から上段を奇数、下段を偶数として読み取り、上下段を個別走査して6列のX座標・幅を確認しました。G1・G2・10G3・10G4のアップリンクとG5のPoE受電ポートは対象外です。C9200CXはスタック非対応として1台表示とします。実機との照合は未実施です。",
+    "sources": [
+      {
+        "label": "Cisco公式 ダウンリンク・アップリンク仕様とスタック対応（表2・5・8）",
+        "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/nb-06-cat9200-ser-data-sheet-cte-en.html"
+      },
+      {
+        "label": "Cisco公式 インタフェース命名規則",
+        "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/configuration_guide/int_hw/b_1715_int_and_hw_9200_cg/configuring_interface_characteristics.html#interface_configuration_mode"
+      }
+    ]
+  }
+}

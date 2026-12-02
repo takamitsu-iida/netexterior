@@ -1,0 +1,27 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.env
+*.py[cod]
+certs/
+
+# Frontend dependencies and build output.
+node_modules/
+dist/
+dist-pages/
+.tools/
+
+# Quarantined implementation and derived data are not active project resources.
+.legacy/
+
+# Machine-specific trust material and sources with unconfirmed distribution rights stay local.
+certs/*.pem
+data/source_manuals/
+data/runs/
+data/manual_store/
+data/visio/*.vssx
+data/visio/downloads/
+data/visio-work/
+public/visio-textures/
+*.pdf

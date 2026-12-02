@@ -1,0 +1,2602 @@
+{
+  "version": 1,
+  "acquisition": {
+    "seedUrl": "https://www.cisco.com/c/en/us/products/visio-stencil-listing.html",
+    "listingSha256": "37a8cce9576086f68766696bfa606c6b455240e69acfe4b53aa3f65254420fd1",
+    "download": {
+      "url": "https://www.cisco.com/c/dam/assets/prod/visio/visio/switches-catalyst-9000.zip",
+      "label": "Switches-Catalyst 9000 / Cisco C9000",
+      "lastModified": null,
+      "etag": "\"5ae777e-66087d746ccca\"",
+      "bytes": 95319934,
+      "sha256": "152f58758ee8f5dbe66bd8eda82a0caedd9394119b17457e9984235586f8cb19"
+    },
+    "retrievedAt": "2026-12-01T05:04:29.837015+00:00",
+    "stencils": [
+      {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "originalFile": "Switches - Catalyst 9000.vssx",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200-24P Front",
+      "id": "c9200-24p",
+      "name": "C9200-24P Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": true,
+        "ports": true
+      },
+      "rearMaster": "C9200-24x Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200-24P Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master1.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200-24P",
+          "PartNumber": "C9200-24P",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200 48-port Data Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200-24T Front",
+      "id": "c9200-24t",
+      "name": "C9200-24T Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": true,
+        "ports": true
+      },
+      "rearMaster": "C9200-24x Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200-24T Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master2.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200-24T",
+          "PartNumber": "C9200-24T",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200 24-port Data Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200-48P Front",
+      "id": "c9200-48p",
+      "name": "C9200-48P Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": true,
+        "ports": true
+      },
+      "rearMaster": "C9200-48x Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200-48P Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master4.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200-48P",
+          "PartNumber": "C9200-48P",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200 48-port PoE+ Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200-48T Front",
+      "id": "c9200-48t",
+      "name": "C9200-48T Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": true,
+        "ports": true
+      },
+      "rearMaster": "C9200-48x Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200-48T Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master5.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200-48T",
+          "PartNumber": "C9200-48T",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200 48-port Data Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-12P-2X2G Front",
+      "id": "c9200cx-12p-2x2g",
+      "name": "C9200CX-12P-2X2G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9200CX-12P-2X2G Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-12P-2X2G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master7.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-12P-2X2G",
+          "PartNumber": "C9200CX-12P-2X2G",
+          "View": "Front",
+          "ShapeCategory": "Chassis Module",
+          "ProductDescription": "Catalyst 9200CX 12-port 1G, 2x10G and 2x1G"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-12P-2XGH Front",
+      "id": "c9200cx-12p-2xgh",
+      "name": "C9200CX-12P-2XGH Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": true
+      },
+      "rearMaster": "C9200CX-12P-2XGH Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-12P-2XGH Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master9.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-12P-2XGH",
+          "PartNumber": "C9200CX-12P-2XGH",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Catalyst 9200CX 12-port 1G, 2x10G and 2x1G, POE+, HVDC"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-12T-2X2G Front",
+      "id": "c9200cx-12t-2x2g",
+      "name": "C9200CX-12T-2X2G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": true
+      },
+      "rearMaster": "C9200CX-12T-2X2G Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-12T-2X2G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master11.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-12T-2X2G",
+          "PartNumber": "C9200CX-12T-2X2G",
+          "View": "Front",
+          "ShapeCategory": "Chassis Module",
+          "ProductDescription": "Catalyst 9200CX 12-port 1G, 2x10G and 2x1G"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-8P-2X2G Front",
+      "id": "c9200cx-8p-2x2g",
+      "name": "C9200CX-8P-2X2G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9200CX-8P-2X2G Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-8P-2X2G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master13.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-8P-2X2G",
+          "PartNumber": "C9200CX-8P-2X2G",
+          "View": "Front",
+          "ShapeCategory": "Chassis Module",
+          "ProductDescription": "Catalyst 9200CX 8-port 1G, 2x10G and 2x1G"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-8P-2XGH Front",
+      "id": "c9200cx-8p-2xgh",
+      "name": "C9200CX-8P-2XGH Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9200CX-8P-2XGH Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-8P-2XGH Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master15.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-8P-2XGH",
+          "PartNumber": "C9200CX-8P-2XGH",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Catalyst 9200CX 8-port 1G, 2x10G and 2x1G, POE+, HVDC"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-8UXG-2X Front",
+      "id": "c9200cx-8uxg-2x",
+      "name": "C9200CX-8UXG-2X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9200CX-8UXG-2X Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-8UXG-2X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master17.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-8UXG-2X",
+          "PartNumber": "C9200CX-8UXG-2X",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Catalyst 9200CX 4-port mGig and 4-port 1G, 2x10G, UPOE"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200CX-8UXG-2XH Front",
+      "id": "c9200cx-8uxg-2xh",
+      "name": "C9200CX-8UXG-2XH Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9200CX-8UXG-2XH Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200CX-8UXG-2XH Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master19.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200CX-8UXG-2XH",
+          "PartNumber": "C9200CX-8UXG-2XH",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Catalyst 9200CX 4-port mGig and 4-port 1G, 2x10G, UPOE, HVDC"
+        },
+        "drawingDimensionsMm": {
+          "width": 269.24,
+          "height": 43.942
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-24P-4G Front",
+      "id": "c9200l-24p-4g",
+      "name": "C9200L-24P-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-24P-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master22.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-24P-4G",
+          "PartNumber": "C9200L-24P-4G",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 24-port PoE+ 4x1G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-24P-4X Front",
+      "id": "c9200l-24p-4x",
+      "name": "C9200L-24P-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-24P-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master23.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-24P-4X",
+          "PartNumber": "C9200L-24P-4X",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 48-port Data 4x10G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-24T-4G Front",
+      "id": "c9200l-24t-4g",
+      "name": "C9200L-24T-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-24T-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master24.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-24T-4G",
+          "PartNumber": "C9200L-24T-4G",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 24-port Data 4x1G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-24T-4X Front",
+      "id": "c9200l-24t-4x",
+      "name": "C9200L-24T-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-24T-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master25.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-24T-4X",
+          "PartNumber": "C9200L-24T-4X",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 24-port Data 4x10G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-48P-4G Front",
+      "id": "c9200l-48p-4g",
+      "name": "C9200L-48P-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-48P-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master26.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-48P-4G",
+          "PartNumber": "C9200L-48P-4G",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L48-port PoE+ 4x1G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-48P-4X Front",
+      "id": "c9200l-48p-4x",
+      "name": "C9200L-48P-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-48P-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master27.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-48P-4X",
+          "PartNumber": "C9200L-48P-4X",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 24-port Data 4x1G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-48T-4G Front",
+      "id": "c9200l-48t-4g",
+      "name": "C9200L-48T-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-48T-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master28.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-48T-4G",
+          "PartNumber": "C9200L-48T-4G",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 48-port Data 4x1G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9200L-48T-4X Front",
+      "id": "c9200l-48t-4x",
+      "name": "C9200L-48T-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9200L-48T-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master29.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9200L-48T-4X",
+          "PartNumber": "C9200L-48T-4X",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9200L 48-port Data 4x10G uplink Switch",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300-24P Front",
+      "id": "c9300-24p",
+      "name": "C9300-24P Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": true
+      },
+      "rearMaster": "C9300-24P Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300-24P Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master33.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300-24P",
+          "PartNumber": "C9300-24P",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300 24-port PoE+, NW Ess. & DNA Ess. 3Y",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300-24S Front",
+      "id": "c9300-24s",
+      "name": "C9300-24S Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300-24S Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300-24S Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master35.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300-24S",
+          "PartNumber": "C9300-24S",
+          "View": "Front",
+          "ProductDescription": "Stackable 24 1G SFP ports; two power supply slots with 715 WAC power supply installed by default; supports StackWise-480 and StackPower.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300-24U Front",
+      "id": "c9300-24u",
+      "name": "C9300-24U Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300-24U Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300-24U Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master37.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300-24U",
+          "PartNumber": "C9300-24U",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300 24-port UPOE, NW Ess. & DNA Ess. 3Y",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300-48P Front",
+      "id": "c9300-48p",
+      "name": "C9300-48P Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": true,
+        "ports": true
+      },
+      "rearMaster": "C9300-48P Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300-48P Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master39.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300-48P",
+          "PartNumber": "C9300-48P",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300 48-port PoE+, NW Ess. & DNA Ess. 3Y",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300-48S Front",
+      "id": "c9300-48s",
+      "name": "C9300-48S Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300-48S Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300-48S Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master41.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300-48S",
+          "PartNumber": "C9300-48S",
+          "View": "Front",
+          "ProductDescription": "Stackable 48 1G SFP ports; two power supply slots with 715 WAC power supply installed by default; supports StackWise-480 and StackPower.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300-48U Front",
+      "id": "c9300-48u",
+      "name": "C9300-48U Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300-48U Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300-48U Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master43.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300-48U",
+          "PartNumber": "C9300-48U",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300 48-port UPOE, NW Ess. & DNA Ess. 3Y",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-24P-4G Front",
+      "id": "c9300l-24p-4g",
+      "name": "C9300L-24P-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-24P-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master45.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-24P-4G",
+          "PartNumber": "C9300L-24P-4G",
+          "View": "Front",
+          "ProductDescription": "Stackable 24x10/100/1000M PoE+ ports; 4x1G SFP fixed uplink ports; PoE budget of 505W with 715 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-24P-4X Front",
+      "id": "c9300l-24p-4x",
+      "name": "C9300L-24P-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-24P-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master46.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-24P-4X",
+          "PartNumber": "C9300L-24P-4X",
+          "View": "Front",
+          "ProductDescription": "Stackable 24x10/100/1000M PoE+ ports; 4x10G SFP+ fixed uplink ports; PoE budget of 505W with 715 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-24T-4G Front",
+      "id": "c9300l-24t-4g",
+      "name": "C9300L-24T-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-24T-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master47.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-24T-4G",
+          "PartNumber": "C9300L-24T-4G",
+          "View": "Front",
+          "ProductDescription": "Stackable 24x10/100/1000M Ethernet ports; 4x1G SFP fixed uplink ports; 350 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-24T-4X Front",
+      "id": "c9300l-24t-4x",
+      "name": "C9300L-24T-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-24T-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master48.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-24T-4X",
+          "PartNumber": "C9300L-24T-4X",
+          "View": "Front",
+          "ProductDescription": "Stackable 24x10/100/1000M Ethernet ports; 4x10G SFP+ fixed uplink ports; 350 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-48P-4G Front",
+      "id": "c9300l-48p-4g",
+      "name": "C9300L-48P-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-48P-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master49.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-48P-4G",
+          "PartNumber": "C9300L-48P-4G",
+          "View": "Front",
+          "ProductDescription": "Stackable 48x10/100/1000M PoE+ ports; 4x1G SFP fixed uplink ports; PoE budget of 505W with 715 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-48P-4X Front",
+      "id": "c9300l-48p-4x",
+      "name": "C9300L-48P-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-48P-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master50.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-48P-4X",
+          "PartNumber": "C9300L-48P-4X",
+          "View": "Front",
+          "ProductDescription": "Stackable 48x10/100/1000M PoE+ ports; 4x10G SFP+ fixed uplink ports; PoE budget of 505W with 715 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-48T-4G Front",
+      "id": "c9300l-48t-4g",
+      "name": "C9300L-48T-4G Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-48T-4G Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master51.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-48T-4G",
+          "PartNumber": "C9300L-48T-4G",
+          "View": "Front",
+          "ProductDescription": "Stackable 48x10/100/1000M Ethernet ports; 4x1G SFP fixed uplink ports; 350 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300L-48T-4X Front",
+      "id": "c9300l-48t-4x",
+      "name": "C9300L-48T-4X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300L-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300L-48T-4X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master52.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300L-48T-4X",
+          "PartNumber": "C9300L-48T-4X",
+          "View": "Front",
+          "ProductDescription": "Stackable 48x10/100/1000M Ethernet ports; 4x10G SFP+ fixed uplink ports; 350 WAC power supply; supports StackWise-320.",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300LM-24U-4Y Front",
+      "id": "c9300lm-24u-4y",
+      "name": "C9300LM-24U-4Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300LM-24U-4Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300LM-24U-4Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master53.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300LM-24U-4Y",
+          "PartNumber": "C9300LM-24U-4Y",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "24 port 1G (1G/100M/10M) with Cisco UPOE"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300LM-48T-4Y Front",
+      "id": "c9300lm-48t-4y",
+      "name": "C9300LM-48T-4Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300LM-48T-4Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300LM-48T-4Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master55.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300LM-48T-4Y",
+          "PartNumber": "C9300LM-48T-4Y",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "48 port 1G (1G/100M/10M) Data"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300LM-48U-4Y Front",
+      "id": "c9300lm-48u-4y",
+      "name": "C9300LM-48U-4Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300LM-48U-4Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300LM-48U-4Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master57.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300LM-48U-4Y",
+          "PartNumber": "C9300LM-48U-4Y",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "48 port 1G (1G/100M/10M) with Cisco UPOE"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300LM-48UX-4Y Front",
+      "id": "c9300lm-48ux-4y",
+      "name": "C9300LM-48UX-4Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300LM-48UX-4Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300LM-48UX-4Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master59.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300LM-48UX-4Y",
+          "PartNumber": "C9300LM-48UX-4Y",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "48 port Cisco UPOE, 8 port 10G Multigigabit (10G/5G/2.5G/1G/100M) + 40 port 1G (1G/100M/10M)"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300X-12Y Front",
+      "id": "c9300x-12y",
+      "name": "C9300X-12Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300X-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300X-12Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master66.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300X-12Y",
+          "PartNumber": "C9300X-12Y",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300 12-port 25G/10G/1G SFP28 with modular uplinks"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300X-24HX Front",
+      "id": "c9300x-24hx",
+      "name": "C9300X-24HX Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300X-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300X-24HX Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master67.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300X-24HX",
+          "PartNumber": "C9300X-24HX",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300X 24 Cisco UPOE+, 24x 10G Multigigabit (100M, 1G, 2.5G, 5G, or 10 Gbps)",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300X-24Y Front",
+      "id": "c9300x-24y",
+      "name": "C9300X-24Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300X-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300X-24Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master68.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300X-24Y",
+          "PartNumber": "C9300X-24Y",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300 24-port 25G/10G/1G SFP28 with modular uplinks"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300X-48HX Front",
+      "id": "c9300x-48hx",
+      "name": "C9300X-48HX Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300X-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300X-48HX Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master69.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300X-48HX",
+          "PartNumber": "C9300X-48HX",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300X 48 Cisco UPoE+, 48x 10G Multigigabit (100M, 1G, 2.5G, 5G, or 10 Gbps) w/ 90W UPOE+",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300X-48HXN Front",
+      "id": "c9300x-48hxn",
+      "name": "C9300X-48HXN Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300X-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300X-48HXN Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master70.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300X-48HXN",
+          "PartNumber": "C9300X-48HXN",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300X 48 Cisco UPOE+, 8x  10G Multigigabit (100M, 1G, 2.5G, 5G, or 10 Gbps) + 40x 5G Multigigabit   (100M/1G/2.5G/5Gbps)",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9300X-48TX Front",
+      "id": "c9300x-48tx",
+      "name": "C9300X-48TX Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9300X-xx Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9300X-48TX Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master71.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9300X-48TX",
+          "PartNumber": "C9300X-48TX",
+          "View": "Front",
+          "ProductDescription": "Catalyst 9300X 48 Data, 48x 10G Multigigabit (100M, 1G, 2.5G, 5G, or 10 Gbps)",
+          "RackUnits": "1"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-12Y Front",
+      "id": "c9350-12y",
+      "name": "C9350-12Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24/12 S/Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-12Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master77.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-12Y",
+          "PartNumber": "C9350-12Y",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 12-port 25G/10G/1G Fiber"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-24HX Front",
+      "id": "c9350-24hx",
+      "name": "C9350-24HX Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-24HX Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master78.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-24HX",
+          "PartNumber": "C9350-24HX",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 24-port mGig 90W UPOE+"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-24P Front",
+      "id": "c9350-24p",
+      "name": "C9350-24P Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-24P Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master79.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-24P",
+          "PartNumber": "C9350-24P",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 24-port 30W PoE+"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-24S Front",
+      "id": "c9350-24s",
+      "name": "C9350-24S Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24/12 S/Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-24S Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master80.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-24S",
+          "PartNumber": "C9350-24S",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 24-port 1G Fiber"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-24T Front",
+      "id": "c9350-24t",
+      "name": "C9350-24T Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": true,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-24T Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master81.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-24T",
+          "PartNumber": "C9350-24T",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 24-port 1G data only"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-24U Front",
+      "id": "c9350-24u",
+      "name": "C9350-24U Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-24U Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master82.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-24U",
+          "PartNumber": "C9350-24U",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 24-port 60W UPoE"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-24Y Front",
+      "id": "c9350-24y",
+      "name": "C9350-24Y Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24/12 S/Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-24Y Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master83.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-24Y",
+          "PartNumber": "C9350-24Y",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 24-port 25G/10G/1G Fiber"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48HM Front",
+      "id": "c9350-48hm",
+      "name": "C9350-48HM Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48HM Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master88.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48HM",
+          "PartNumber": "C9350-48HM",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 2.5G 90W UPoE+"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48HX Front",
+      "id": "c9350-48hx",
+      "name": "C9350-48HX Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": null,
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48HX Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master89.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48HX",
+          "PartNumber": "C9350-48HX",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 10G-mGig with 90W UPOE+"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48HXG Front",
+      "id": "c9350-48hxg",
+      "name": "C9350-48HXG Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48 HXG Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48HXG Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master90.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48HXG",
+          "PartNumber": "C9350-48HXG",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-Port, 24mGig+24x1G 90W UPOE+ w/ Adv CPU"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48HXN Front",
+      "id": "c9350-48hxn",
+      "name": "C9350-48HXN Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48HXN Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master91.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48HXN",
+          "PartNumber": "C9350-48HXN",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-Port, 12xmGig+36x5G 90W UPoE+"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48P Front",
+      "id": "c9350-48p",
+      "name": "C9350-48P Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48P Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master92.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48P",
+          "PartNumber": "C9350-48P",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 30W PoE+"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48S Front",
+      "id": "c9350-48s",
+      "name": "C9350-48S Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24/12 S/Y Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48S Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master93.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48S",
+          "PartNumber": "C9350-48S",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 1G Fiber"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48T Front",
+      "id": "c9350-48t",
+      "name": "C9350-48T Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48T Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master94.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48T",
+          "PartNumber": "C9350-48T",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 1G data-only"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48TX Front",
+      "id": "c9350-48tx",
+      "name": "C9350-48TX Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48 HX/TX Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48TX Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master95.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48TX",
+          "PartNumber": "C9350-48TX",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 10G-mGig data-only"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9350-48U Front",
+      "id": "c9350-48u",
+      "name": "C9350-48U Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9350-48/24 U/P/T/HX/HXN/HM Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9350-48U Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master96.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9350-48U",
+          "PartNumber": "C9350-48U",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9350 48-port 60W UPoE"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9404R Front",
+      "id": "c9404r",
+      "name": "C9404R Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9404R Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9404R Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master125.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9404R",
+          "PartNumber": "C9404R",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9400 Series 4 slot chassis",
+          "RackUnits": "6"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 266.7
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9407R Front",
+      "id": "c9407r",
+      "name": "C9407R Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9407R Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9407R Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master128.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9407R",
+          "PartNumber": "C9407R",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9400 Series 7 slot chassis",
+          "RackUnits": "10"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 444.5
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9410R Front",
+      "id": "c9410r",
+      "name": "C9410R Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9410R Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9410R Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master131.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9410R",
+          "PartNumber": "C9410R",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9400 Series 10 slot chassis",
+          "RackUnits": "13"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 575.31
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500-16X Front",
+      "id": "c9500-16x",
+      "name": "C9500-16X Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500-16X Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500-16X Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master134.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500-16X",
+          "PartNumber": "C9500-16X",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9500 16-port 10G switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500-24Y4C Front",
+      "id": "c9500-24y4c",
+      "name": "C9500-24Y4C Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500-24Y4C Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500-24Y4C Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master137.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500-24Y4C",
+          "PartNumber": "C9500-24Y4C",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9500 High Performance 24-port 25G switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500-32C Front",
+      "id": "c9500-32c",
+      "name": "C9500-32C Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500-32C Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500-32C Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master139.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500-32C",
+          "PartNumber": "C9500-32C",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9500 High Performance 32-port 100G switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500-32QC Front",
+      "id": "c9500-32qc",
+      "name": "C9500-32QC Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500-32QC Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500-32QC Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master141.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500-32QC",
+          "PartNumber": "C9500-32QC",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9500 High Performance 32-port 40G switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500-48Y4C Front",
+      "id": "c9500-48y4c",
+      "name": "C9500-48Y4C Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500-48Y4C Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500-48Y4C Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master144.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500-48Y4C",
+          "PartNumber": "C9500-48Y4C",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9500 High Performance 48-port 25G switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500X-28C8D Front",
+      "id": "c9500x-28c8d",
+      "name": "C9500X-28C8D Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500X-28C8D Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500X-28C8D Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master148.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500X-28C8D",
+          "PartNumber": "C9500X-28C8D",
+          "View": "Front",
+          "ShapeCategory": "Modular Chassis",
+          "ProductDescription": "Cisco Catalyst 9500X with 28x100G + 8x400G Gigabit Ethernet"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9500X-60L4D Front",
+      "id": "c9500x-60l4d",
+      "name": "C9500X-60L4D Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9500X-60L4D Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9500X-60L4D Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master150.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9500X-60L4D",
+          "PartNumber": "C9500X-60L4D",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco Catalyst 9500X Switch with 60x 50G + 4x 400G Gigabit Ethernet"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9550-24L4CD Front",
+      "id": "c9550-24l4cd",
+      "name": "C9550-24L4CD Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9550-24L4CD Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9550-24L4CD Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master154.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9550-24L4CD",
+          "PartNumber": "C9550-24L4CD",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9550 24x25/50G + 4x100G/ 2x400G Switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9550-32C Front",
+      "id": "c9550-32c",
+      "name": "C9550-32C Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9550-32C Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9550-32C Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master156.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9550-32C",
+          "PartNumber": "C9550-32C",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9550 32x100G Switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9550-48L4CD Front",
+      "id": "c9550-48l4cd",
+      "name": "C9550-48L4CD Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9550-48L4CD Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9550-48L4CD Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master158.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9550-48L4CD",
+          "PartNumber": "C9550-48L4CD",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9550 48x25/50G + 4x100G/ 2x400G Switch"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 44.324
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9550-64C-XL Front",
+      "id": "c9550-64c-xl",
+      "name": "C9550-64C-XL Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9550-64C-XL Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9550-64C-XL Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master160.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9550-64C-XL",
+          "PartNumber": "C9550-64C-XL",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9550 64x100G Switch (2RU)"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 88.9
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9550-96L4D Front",
+      "id": "c9550-96l4d",
+      "name": "C9550-96L4D Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9550-96L4D Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9550-96L4D Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master162.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9550-96L4D",
+          "PartNumber": "C9550-96L4D",
+          "View": "Front",
+          "ShapeCategory": "Non-Modular Chassis",
+          "ProductDescription": "Cisco C9550 96x25/50G + 4x400G Switch (2RU)"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 88.9
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9606R Front",
+      "id": "c9606r",
+      "name": "C9606R Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9606R Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9606R Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master180.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9606R",
+          "PartNumber": "C9606R",
+          "View": "Front",
+          "ProductDescription": "Cisco Catalyst 9600 Series 6 Slot Chassis",
+          "RackUnits": "8"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 354.33
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    },
+    {
+      "key": "Switches - Catalyst 9000.vssx::C9610R Front",
+      "id": "c9610r",
+      "name": "C9610R Front",
+      "kind": "front",
+      "available": true,
+      "include": {
+        "rack": false,
+        "ports": false
+      },
+      "rearMaster": "C9610R Rear",
+      "stencil": {
+        "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+        "master": "C9610R Front",
+        "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a"
+      },
+      "metadata": {
+        "masterPath": "visio/masters/master185.xml",
+        "properties": {
+          "Manufacturer": "Cisco Systems",
+          "ProductNumber": "C9610R",
+          "PartNumber": "C9610R",
+          "View": "Front",
+          "ShapeCategory": "Modular Chassis",
+          "ProductDescription": "Cisco C9610 Series Smart Switches 10-slot chassis"
+        },
+        "drawingDimensionsMm": {
+          "width": 482.6,
+          "height": 799.338
+        },
+        "physicalDimensionsMm": null,
+        "dimensionNote": "Visio shape dimensions, possibly including rack ears; not chassis dimensions. Depth is unknown."
+      }
+    }
+  ]
+}

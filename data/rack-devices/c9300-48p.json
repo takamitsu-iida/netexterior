@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "device": {
+    "id": "c9300-48p",
+    "model": "C9300-48P",
+    "ports": 48,
+    "uHeight": 1,
+    "dimensionsMm": { "width": 445, "height": 44, "depth": 449 },
+    "panelWidthMm": 482.6,
+    "clearanceMm": { "frontCable": 80, "rearPowerCable": 100 },
+    "weightKg": 7.59,
+    "referencePowerW": 110.2,
+    "powerCondition": "715W電源、115VAC、アップリンク未搭載、PoE給電なしのCisco測定例",
+    "depthCondition": "標準715W電源搭載時",
+    "appearanceNote": "背面画像は1100W電源の構成例で、寸法・重量の条件（715W）と異なります。",
+    "sourceUrl": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9300-series-switches/nb-06-cat9300-ser-data-sheet-cte-en.html"
+  },
+  "stencil": {
+    "file": "Switches - Catalyst 9000.vssx",
+    "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a",
+    "front": "C9300-48P Front",
+    "rear": "C9300-48P Rear"
+  },
+  "images": {
+    "front": { "file": "c9300-48p-front.png", "width": 2285, "height": 218, "sha256": "650735ed8ab1cdf401f24457459101001b623a75cf90d5bcd5e7f9d9b8511571" },
+    "rear": { "file": "c9300-48p-rear.png", "width": 2285, "height": 217, "sha256": "84114b4e8e4d9a1d75899213eba64bcd963128fe31c7abe65d7980c84f4c8eb3" }
+  },
+  "review": { "status": "documented", "note": "既存MVPの公式資料に基づく定義を移行。ケーブル余裕は仮定値、実機未照合。" }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "device": {
+    "id": "c9350-24t",
+    "model": "C9350-24T",
+    "ports": 24,
+    "uHeight": 1,
+    "dimensionsMm": { "width": 445, "height": 44, "depth": 420 },
+    "panelWidthMm": 482.6,
+    "clearanceMm": { "frontCable": 80, "rearPowerCable": 100 },
+    "weightKg": 6.26,
+    "referencePowerW": 74.5,
+    "powerCondition": "500W電源、115VAC、アップリンク未搭載、PoE給電なしのCisco測定例",
+    "depthCondition": "標準500W電源搭載時",
+    "appearanceNote": "正面画像の銘板は「C9350 24G」表記、背面画像はC9350シリーズ共通図です。",
+    "sourceUrl": "https://www.cisco.com/site/us/en/products/collateral/networking/switches/c9350-series-smart-switches/c9350-series-smart-switches-ds.html"
+  },
+  "stencil": {
+    "file": "Switches - Catalyst 9000.vssx",
+    "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a",
+    "front": "C9350-24T Front",
+    "rear": "C9350-48/24 U/P/T/HX/HXN/HM Rear"
+  },
+  "images": {
+    "front": { "file": "c9350-24t-front.png", "width": 2285, "height": 218, "sha256": "598eed5f2ed4c5f18820855fb7b866a8918264d10bbeb9d3bb60dcd30f1126a4" },
+    "rear": { "file": "c9350-24t-rear.png", "width": 2284, "height": 213, "sha256": "0339964f91b1daa9e32f448d535fb7efa36fda524b04372f6d8224b1000fb17f" }
+  },
+  "review": { "status": "documented", "note": "既存MVPの公式資料に基づく定義を移行。ケーブル余裕は仮定値、実機未照合。" }
+}

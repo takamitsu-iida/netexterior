@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "device": {
+    "id": "c9200-24t",
+    "model": "C9200-24T",
+    "ports": 24,
+    "uHeight": 1,
+    "dimensionsMm": { "width": 445, "height": 44, "depth": 391 },
+    "panelWidthMm": 482.6,
+    "clearanceMm": { "frontCable": 80, "rearPowerCable": 100 },
+    "weightKg": 5,
+    "referencePowerW": 41.2,
+    "powerCondition": "Cisco表17: 115VAC/60Hz、125W電源、C9200-NM-4X1Gアップリンク、ATIS IMIXトラフィックの加重平均Pw。電源容量ではありません",
+    "depthCondition": "Cisco表10の筐体＋FEP＋ファン。筐体単体の奥行は350mm。ケーブル余裕は別途加算します。",
+    "appearanceNote": "前面図はC9200-NM-BLANK、背面は電源2台を描いた共通図です。実機のモジュール・電源搭載状態や電力測定時の構成とは異なる場合があります。",
+    "sourceUrl": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/nb-06-cat9200-ser-data-sheet-cte-en.html"
+  },
+  "stencil": {
+    "file": "058e4d3a8a77ad56-Switches - Catalyst 9000.vssx",
+    "sha256": "058e4d3a8a77ad56de45aa7b61070eaf10c7013423888317313e77455532106a",
+    "front": "C9200-24T Front",
+    "rear": "C9200-24x Rear"
+  },
+  "images": {
+    "front": {
+      "file": "c9200-24t-front.png",
+      "width": 2285,
+      "height": 218,
+      "sha256": "6f9eaa852b7f540828d80c22757e7a3a82f301449811b66df40622d10efb325d"
+    },
+    "rear": {
+      "file": "c9200-24t-rear.png",
+      "width": 2283,
+      "height": 213,
+      "sha256": "cdf3ba852157262b0ba50315de07824588db657fbf43dfadd2213f3fe5124fce"
+    }
+  },
+  "review": {
+    "status": "documented",
+    "note": "Cisco表2・10・11・17とVisio正背面図を確認。表11の重量は電源・モジュール数の内訳が未記載。前80mm・後100mmのケーブル余裕はアプリの仮定。実機未照合。"
+  }
+}
